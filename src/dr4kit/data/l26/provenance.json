@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/esa/gaia-dr4-parallax-bias-correction",
+  "commit": "ab787f24c23fb58b967324da62dc5039614b98e0",
+  "copyright": "Lund University 2026",
+  "license": "ESA-PL Permissive v2.5",
+  "modified": false,
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "sha256": "aac736c612d734aaf449dca4d5a16a40b36e9fc4aa5c9663141c1643fcb247aa"
+    },
+    {
+      "path": "knots_A48_CY31.csv",
+      "sha256": "33a5afdb9fef8f86eb43da5b00bb350aa9a07fbf0ceaca0bcd68b6cf37fb83d7"
+    },
+    {
+      "path": "knots_A48_HX30.csv",
+      "sha256": "1c9cec16139447e1e08b8515fefd4086932d4b772bd6ebecd2469c21da9ed0e7"
+    },
+    {
+      "path": "nuEff_A48_CY31.csv",
+      "sha256": "5f4b08e710fd782ef3b07dd271400b710bef37e4caafee554f8902facc63b30a"
+    },
+    {
+      "path": "nuEff_A48_HX30.csv",
+      "sha256": "aab6ecacad420d63bb4442e3b00746d417d80e516fd9ad9f84b7346cb23dfd33"
+    },
+    {
+      "path": "xValp_A48_CY31.csv",
+      "sha256": "f08c5c7909f35e3dc447aa361404f91a4e73faf717509c5909a610876b72efa5"
+    },
+    {
+      "path": "xValp_A48_HX30.csv",
+      "sha256": "bf12601c787bfffba57b509e0d87c65a6d7377ed819644748ce8dceb54d3359c"
+    }
+  ]
+}

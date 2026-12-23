@@ -1,0 +1,20 @@
+dr4kit 0.1.0
+
+Sohaib Ali wrote the independent Python implementation and distributes it
+under the MIT license. ESA and Gaia DPAC do not endorse this package.
+
+The six CSV files in dr4kit/data/l26 (under src in the source tree) are
+unmodified copies of the knots, nuEff and xValp tables for A48_CY31 and
+A48_HX30. Copyright Lund University 2026. ESA-PL Permissive v2.5 applies
+to these tables. Their original license is in data/l26/LICENSE.txt beside
+the tables. The adjacent provenance.json records the paths and SHA-256
+hashes for this upstream revision.
+
+https://github.com/esa/gaia-dr4-parallax-bias-correction/tree/ab787f24c23fb58b967324da62dc5039614b98e0
+
+When redistributing these tables or modifications, retain the license,
+copyright, attribution and notices. Give notice of their use and the
+applicable license and make best efforts to ensure downstream distributors
+do the same. Follow sections 3 and 4 of the included license, including
+the CHANGELOG and LEGAL obligations for contributors. Do not imply
+endorsement by ESA or the licensor.

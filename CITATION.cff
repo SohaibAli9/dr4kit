@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "Cite dr4kit and the Lindegren et al. model when using this software."
+title: "dr4kit"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Ali
+    given-names: Sohaib
+abstract: "Correlated systematic errors and sky-pattern budgets for Gaia DR4 parallaxes."
+references:
+  - type: article
+    title: "Gaia Data Release 4: A tentative recipe for the parallax bias versus magnitude, colour, and position"
+    authors:
+      - family-names: Lindegren
+        given-names: L.
+      - family-names: Torra
+        given-names: F.
+      - family-names: Ramos-Lerate
+        given-names: M.
+      - family-names: Hernández
+        given-names: J.
+      - family-names: Hobbs
+        given-names: D.
+      - family-names: Klioner
+        given-names: S.
+      - family-names: Bastian
+        given-names: U.
+      - family-names: Biermann
+        given-names: M.
+      - family-names: Crowley
+        given-names: C.
+      - family-names: de Torres
+        given-names: A.
+      - family-names: Delgado
+        given-names: A.
+      - family-names: Dolgakov
+        given-names: I.
+      - family-names: Gerlach
+        given-names: E.
+      - family-names: Geyer
+        given-names: R.
+      - family-names: Lammers
+        given-names: U.
+      - family-names: Meichsner
+        given-names: J.
+      - family-names: Ortiz de Landaluce
+        given-names: I.
+      - family-names: Sahlmann
+        given-names: J.
+      - family-names: Serpell
+        given-names: E.
+      - family-names: Steidelmüller
+        given-names: H.
+      - family-names: Teyssier
+        given-names: D.
+    journal: "Astronomy & Astrophysics"
+    year: 2026
+    doi: "10.1051/0004-6361/202661211"

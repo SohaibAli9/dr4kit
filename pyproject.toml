@@ -1,0 +1,52 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dr4kit"
+version = "0.1.0"
+description = "Correlated systematic errors and sky-pattern budgets for Gaia DR4 parallaxes."
+readme = "README.md"
+authors = [{name = "Sohaib Ali"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+license = "MIT AND LicenseRef-ESA-PL-Permissive-2.5"
+license-files = ["LICENSE", "NOTICE", "LEGAL", "CHANGELOG", "CHANGELOG.md", "src/dr4kit/data/l26/LICENSE.txt"]
+keywords = ["Gaia", "DR4", "astrometry", "parallax", "covariance"]
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Scientific/Engineering :: Astronomy",
+  "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7", "build", "twine"]
+examples = ["nbclient>=0.8", "nbformat>=5.7", "ipykernel>=6", "matplotlib>=3.7"]
+
+[tool.hatch.build.targets.wheel]
+only-include = [
+  "src/dr4kit/__init__.py",
+  "src/dr4kit/harmonics.py",
+  "src/dr4kit/covariance.py",
+  "src/dr4kit/shapley.py",
+  "src/dr4kit/py.typed",
+  "src/dr4kit/data/l26",
+]
+sources = ["src"]
+include = [
+  "src/dr4kit/*.py",
+  "src/dr4kit/py.typed",
+  "src/dr4kit/data/l26/*.csv",
+  "src/dr4kit/data/l26/LICENSE.txt",
+  "src/dr4kit/data/l26/provenance.json",
+]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src/dr4kit", "/tests", "/docs", "/examples", "/CITATION.cff",
+  "/README.md", "/pyproject.toml", "/LICENSE", "/NOTICE", "/LEGAL", "/CHANGELOG*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error"]
