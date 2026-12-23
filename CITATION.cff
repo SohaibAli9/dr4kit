@@ -6,6 +6,9 @@ version: "0.1.0"
 authors:
   - family-names: Ali
     given-names: Sohaib
+    email: sohaibali999@gmail.com
+    orcid: "https://orcid.org/0009-0008-1829-9027"
+repository-code: "https://github.com/SohaibAli9/dr4kit"
 abstract: "Correlated systematic errors and sky-pattern budgets for Gaia DR4 parallaxes."
 references:
   - type: article

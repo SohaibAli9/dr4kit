@@ -2,7 +2,7 @@
 
 ## 0.1.0 (2026-12-23, unreleased)
 
-Sohaib Ali (sohaib@olympuslabs.ink) added local bias evaluation, harmonic
+Sohaib Ali (sohaibali999@gmail.com) added local bias evaluation, harmonic
 terms, Shapley allocation, exact tiled residual covariance, weighted fits
 and error budgets. All sample sizes use the same pairwise kernel.
 
