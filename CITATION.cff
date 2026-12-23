@@ -3,6 +3,9 @@ message: "Cite dr4kit and the Lindegren et al. model when using this software."
 title: "dr4kit"
 type: software
 version: "0.1.0"
+doi: "10.5281/zenodo.25577169"
+date-released: "2026-12-23"
+license: MIT
 authors:
   - family-names: Ali
     given-names: Sohaib
